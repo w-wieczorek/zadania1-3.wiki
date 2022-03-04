@@ -5,15 +5,16 @@ Zadania do przedmiotu Optymalizacja kombinatoryczna
 
 [zad4_5.pdf](https://github.com/w-wieczorek/zadania1-3/files/8188739/zad4_5.pdf)
 
-Przykładowe dane wejściowe dla zadania Minimalna liczba operacji:
+Przykładowe dane wejściowe dla zadania _Minimalna liczba operacji_:
 
 `bcdddabbadabcbdaddcaacaaddbdddadacbcbdacbbdcacdcabddbbdacdadbaacdaaaccdaaacaaacc`
 
 Spodziewany wynik = `16`.
 
-Przykładowe dane wejściowe dla zadania Dwa zbiory:
+Przykładowe dane wejściowe dla zadania _Dwa zbiory_:
 
-`1
+```
+1
 92
 
 aaaa
@@ -106,6 +107,7 @@ aacba
 bab
 abacaa
 aaabaa
-bacba`
+bacba
+```
 
 Spodziewany wynik: `Tak`.
