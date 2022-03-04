@@ -7,13 +7,13 @@ Zadania do przedmiotu Optymalizacja kombinatoryczna
 
 Przykładowe dane wejściowe dla zadania Minimalna liczba operacji:
 
-bcdddabbadabcbdaddcaacaaddbdddadacbcbdacbbdcacdcabddbbdacdadbaacdaaaccdaaacaaacc
+`bcdddabbadabcbdaddcaacaaddbdddadacbcbdacbbdcacdcabddbbdacdadbaacdaaaccdaaacaaacc`
 
-Spodziewany wynik = 16.
+Spodziewany wynik = `16`.
 
 Przykładowe dane wejściowe dla zadania Dwa zbiory:
 
-1
+`1
 92
 
 aaaa
@@ -106,6 +106,6 @@ aacba
 bab
 abacaa
 aaabaa
-bacba
+bacba`
 
-Spodziewany wynik: Tak.
+Spodziewany wynik: `Tak`.
