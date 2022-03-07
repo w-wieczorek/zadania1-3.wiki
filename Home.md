@@ -1,17 +1,17 @@
 
-Zadania do przedmiotu Optymalizacja kombinatoryczna
+# Zadania do przedmiotu Optymalizacja kombinatoryczna
 
 [zad1_3.pdf](https://github.com/w-wieczorek/zadania1-3/files/8149248/zad1_3.pdf)
 
 [zad4_5.pdf](https://github.com/w-wieczorek/zadania1-3/files/8188739/zad4_5.pdf)
 
-Przykładowe dane wejściowe dla zadania _Minimalna liczba operacji_:
+### Przykładowe dane wejściowe dla zadania _Minimalna liczba operacji_:
 
 `bcdddabbadabcbdaddcaacaaddbdddadacbcbdacbbdcacdcabddbbdacdadbaacdaaaccdaaacaaacc`
 
 Spodziewany wynik = `16`.
 
-Przykładowe dane wejściowe dla zadania _Dwa zbiory_:
+### Przykładowe dane wejściowe dla zadania _Dwa zbiory_:
 
 ```
 1
