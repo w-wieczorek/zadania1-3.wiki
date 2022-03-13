@@ -114,7 +114,8 @@ Spodziewany wynik: `Tak`.
 
 ### Zadanie 6.
 
-Dany jest następujący zbiór, _X_, całkowitych liczb dodatnich:
+Dany jest następujący zbiór, <img src="https://render.githubusercontent.com/render/math?math=X">, 
+całkowitych liczb dodatnich:
 
 ```
 2362248808949393805211386717001578169258754996664471520714268152500440397574729337453281211442634528
@@ -219,10 +220,14 @@ Dany jest następujący zbiór, _X_, całkowitych liczb dodatnich:
 8932114591353898181362808386577064823377560452175543395561926543722696758113375173071141638479230721
 ```
 
-Napisz program wczytujący dużą liczbę całkowitą _n_ i odpowiadający na pytanie, czy istnieje taki podzbiór
+Napisz program wczytujący dużą liczbę całkowitą <img src="https://render.githubusercontent.com/render/math?math=n"> 
+i odpowiadający na pytanie, czy istnieje taki podzbiór
 <img src="https://render.githubusercontent.com/render/math?math=Y \subseteq X">, 
-że <img src="https://render.githubusercontent.com/render/math?math=\sum_{y \in Y} y = n">. 
-Na przykład, jeśli _n_ jest równe
+że 
+
+<img src="https://render.githubusercontent.com/render/math?math=\displaystyle\sum_{y \in Y} y = n">. 
+
+Na przykład, jeśli <img src="https://render.githubusercontent.com/render/math?math=n"> jest równe
 
 `266236489804938673224852361160667083765223196819921574556078068297804848109014424812797964553615106192`
 
