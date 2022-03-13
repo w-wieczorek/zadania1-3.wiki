@@ -220,14 +220,14 @@ całkowitych liczb dodatnich:
 8932114591353898181362808386577064823377560452175543395561926543722696758113375173071141638479230721
 ```
 
-Napisz program wczytujący dużą liczbę całkowitą <img src="https://render.githubusercontent.com/render/math?math=n"> 
+Napisz program wczytujący dużą liczbę całkowitą <img src="https://render.githubusercontent.com/render/math?math=N"> 
 i odpowiadający na pytanie, czy istnieje taki podzbiór
 <img src="https://render.githubusercontent.com/render/math?math=Y \subseteq X">, 
 że 
 
-<img src="https://render.githubusercontent.com/render/math?math=\displaystyle\sum_{y \in Y} y = n">. 
+<img src="https://render.githubusercontent.com/render/math?math=\displaystyle\sum_{y \in Y} y = N."> 
 
-Na przykład, jeśli <img src="https://render.githubusercontent.com/render/math?math=n"> jest równe
+Na przykład, jeśli <img src="https://render.githubusercontent.com/render/math?math=N"> jest równe
 
 `266236489804938673224852361160667083765223196819921574556078068297804848109014424812797964553615106192`
 
