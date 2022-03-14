@@ -231,4 +231,5 @@ Na przykład, jeśli <img src="https://render.githubusercontent.com/render/math?
 
 `266236489804938673224852361160667083765223196819921574556078068297804848109014424812797964553615106192`
 
-to odpowiedź powinna być pozytywna. Limit czasowy wynosi 10 sekund.
+to odpowiedź powinna być pozytywna. Program powinien także wyznaczyć zbiór <img src="https://render.githubusercontent.com/render/math?math=Y">.
+Limit czasowy wynosi 10 sekund.
