@@ -5,6 +5,8 @@
 
 [zad4_5.pdf](https://github.com/w-wieczorek/zadania1-3/files/8188739/zad4_5.pdf)
 
+[zad7_8.pdf](https://github.com/w-wieczorek/zadania1-3/files/8309023/zad7_8.pdf)
+
 ### Przykładowe dane wejściowe dla zadania _Minimalna liczba operacji_:
 
 `bcdddabbadabcbdaddcaacaaddbdddadacbcbdacbbdcacdcabddbbdacdadbaacdaaaccdaaacaaacc`
